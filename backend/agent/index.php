@@ -1,0 +1,1 @@
+<?php require '../config/config.php'; require_login(); $title='Dashboard'; include BASE_PATH.'/includes/header.php'; include BASE_PATH.'/includes/dashboard.php'; include BASE_PATH.'/includes/footer.php';

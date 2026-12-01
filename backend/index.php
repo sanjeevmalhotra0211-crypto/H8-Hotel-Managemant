@@ -1,0 +1,1 @@
+<?php require __DIR__.'/config/config.php'; if(is_logged_in()) redirect($_SESSION['user']['role']==='admin'?url('admin/index.php'):url('agent/index.php')); redirect(url('login.php'));
